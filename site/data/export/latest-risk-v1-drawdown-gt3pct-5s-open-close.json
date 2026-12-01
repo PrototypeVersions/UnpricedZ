@@ -5,18 +5,18 @@
     "name": "UNPRICED Risk Lab",
     "repo": "PrototypeVersions/UnpricedZ",
     "experiment": "risk-1.0.0",
-    "codeCommit": "fd29f0896a79486780ab58ca5b118a15d8b024ba"
+    "codeCommit": "c13dbf4c639173b8aaf8eb8257c279fcee0236cd"
   },
-  "forecastId": "unpricedz/2026-11-27/risk-v1-drawdown-gt3pct-5s-open-close",
-  "decisionSession": "2026-11-27",
-  "informationCutoff": "2026-11-27T18:00:00+00:00",
-  "issuedAt": "2026-11-28T03:24:04.330070+00:00",
+  "forecastId": "unpricedz/2026-11-30/risk-v1-drawdown-gt3pct-5s-open-close",
+  "decisionSession": "2026-11-30",
+  "informationCutoff": "2026-11-30T21:00:00+00:00",
+  "issuedAt": "2026-12-01T10:03:07.397651+00:00",
   "entry": {
-    "session": "2026-11-30",
+    "session": "2026-12-01",
     "price": "open"
   },
   "exit": {
-    "session": "2026-12-04",
+    "session": "2026-12-07",
     "price": "close"
   },
   "task": {
@@ -82,26 +82,26 @@
         0.27648475120385235
       ],
       "volatility_only": [
-        0.013832686565634066,
-        0.1804635531386681,
-        0.23151260212729682,
-        0.015433127546245444,
-        0.13748611052845142,
-        0.47413098793700453,
-        0.07131103415862063,
-        0.22450501010658427,
-        0.07100965610848445,
-        0.1540257117034237
+        0.013893895771547236,
+        0.18002347877857452,
+        0.23131047411468078,
+        0.015456658365165734,
+        0.137765522803368,
+        0.4707421401292974,
+        0.07129090617375743,
+        0.22484867711934053,
+        0.07023965249267697,
+        0.15433496618116713
       ]
     }
   },
   "abstained": [],
   "modelAbstentions": [],
   "provenance": {
-    "snapshotPath": "risk_records/risk-1.0.0/forecasts/2026-11-27.json",
-    "snapshotSha256": "97697d6c88aaf84c95adfb03c8c50a85c8638c38a6b70d82b3ee5931070714f1",
+    "snapshotPath": "risk_records/risk-1.0.0/forecasts/2026-11-30.json",
+    "snapshotSha256": "68e50ffd1c2128ff9509f2a4b26deaed8cb78c41ae0a25ba7681c1baeb7cb044",
     "inputFingerprint": {
-      "prices": "40f2d652aa1cb2835b465eb79e27965ff3cef66976a6be4b30d81b6a13fd9f4c",
+      "prices": "931634d26b5a7149f261cb97ca0b061c0d707aa44d97c2364d26c05353b96edb",
       "algorithm": "81814c6d500f450d7bdb70247ceccc57b3b31cc5dfbb6c9071cb024e161dda94"
     }
   },
@@ -112,8 +112,8 @@
     "The five-observation holding window has four NYSE session-index intervals under this contract.",
     "Issue time is when the lab froze the forecast. Hub independently determines whether receipt was timely."
   ],
-  "entryOpen": "2026-11-30T14:30:00+00:00",
-  "exitClose": "2026-12-04T21:00:00+00:00",
+  "entryOpen": "2026-12-01T14:30:00+00:00",
+  "exitClose": "2026-12-07T21:00:00+00:00",
   "holdingWindowObservations": 5,
   "contractRevision": "5bdee50d25f57dac6b85630523f9cdfeb0a5352d"
 }
