@@ -1,6 +1,6 @@
 {
   "status": "live-shadow",
-  "updatedAt": "2026-12-01T12:16:41.714357+00:00",
+  "updatedAt": "2026-12-02T16:51:48.178594+00:00",
   "forecastDates": 19,
   "forecastObservations": 171,
   "latest": {
@@ -410,10 +410,10 @@
     ]
   },
   "summary": {
-    "dates": 14,
-    "observations": 126,
+    "dates": 15,
+    "observations": 135,
     "start": "2026-11-03",
-    "end": "2026-11-20",
+    "end": "2026-11-23",
     "models": [
       {
         "id": "coin_flip",
@@ -421,10 +421,10 @@
         "brier": 0.25,
         "logLoss": 0.6931471805599453,
         "improvement": {
-          "mean": 0.0027066847388562735,
+          "mean": 0.0026042172557551447,
           "low": null,
           "high": null,
-          "dates": 14,
+          "dates": 15,
           "blockSessions": 20,
           "status": "insufficient-dates"
         },
@@ -432,9 +432,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 126,
+            "count": 135,
             "predicted": 0.5,
-            "observed": 0.6349206349206349
+            "observed": 0.6296296296296297
           }
         ],
         "forecastMin": 0.5,
@@ -444,13 +444,13 @@
       {
         "id": "base_rate",
         "name": "Historical base rate",
-        "brier": 0.25270668473885627,
-        "logLoss": 0.6985612386873986,
+        "brier": 0.25260421725575516,
+        "logLoss": 0.698356278094755,
         "improvement": {
           "mean": 0.0,
           "low": null,
           "high": null,
-          "dates": 14,
+          "dates": 15,
           "blockSessions": 20,
           "status": "insufficient-dates"
         },
@@ -458,9 +458,9 @@
           {
             "low": 0.4,
             "high": 0.5,
-            "count": 126,
+            "count": 135,
             "predicted": 0.49031682284694333,
-            "observed": 0.6349206349206349
+            "observed": 0.6296296296296297
           }
         ],
         "forecastMin": 0.49031682284694333,
@@ -470,13 +470,13 @@
       {
         "id": "momentum",
         "name": "Momentum baseline",
-        "brier": 0.24978850903363012,
-        "logLoss": 0.6927241705061659,
+        "brier": 0.249884998749938,
+        "logLoss": 0.6929171735039817,
         "improvement": {
-          "mean": 0.002918175705226164,
+          "mean": 0.0027192185058171558,
           "low": null,
           "high": null,
-          "dates": 14,
+          "dates": 15,
           "blockSessions": 20,
           "status": "insufficient-dates"
         },
@@ -484,16 +484,16 @@
           {
             "low": 0.4,
             "high": 0.5,
-            "count": 63,
-            "predicted": 0.49630990220975285,
-            "observed": 0.6031746031746031
+            "count": 71,
+            "predicted": 0.49638567469242095,
+            "observed": 0.6056338028169014
           },
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 63,
-            "predicted": 0.5013704851391857,
-            "observed": 0.6666666666666666
+            "count": 64,
+            "predicted": 0.5013589180742586,
+            "observed": 0.65625
           }
         ],
         "forecastMin": 0.4891917748358368,
@@ -503,13 +503,13 @@
       {
         "id": "raw_logistic",
         "name": "Logistic before calibration",
-        "brier": 0.2480707687836974,
-        "logLoss": 0.6893078338686831,
+        "brier": 0.2471581167282418,
+        "logLoss": 0.6874771676741144,
         "improvement": {
-          "mean": 0.00463591595515888,
+          "mean": 0.005446100527513365,
           "low": null,
           "high": null,
-          "dates": 14,
+          "dates": 15,
           "blockSessions": 20,
           "status": "insufficient-dates"
         },
@@ -517,16 +517,16 @@
           {
             "low": 0.4,
             "high": 0.5,
-            "count": 11,
-            "predicted": 0.47614103431604166,
-            "observed": 0.7272727272727273
+            "count": 15,
+            "predicted": 0.47739382580175865,
+            "observed": 0.6
           },
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 115,
-            "predicted": 0.5314140051772569,
-            "observed": 0.6260869565217392
+            "count": 120,
+            "predicted": 0.5308602080641068,
+            "observed": 0.6333333333333333
           }
         ],
         "forecastMin": 0.4515014902220907,
@@ -536,13 +536,13 @@
       {
         "id": "logistic",
         "name": "Regularized logistic",
-        "brier": 0.2502583308954699,
-        "logLoss": 0.6936638363488683,
+        "brier": 0.2503406651856585,
+        "logLoss": 0.6938285087363848,
         "improvement": {
-          "mean": 0.0024483538433863554,
+          "mean": 0.002263552070096625,
           "low": null,
           "high": null,
-          "dates": 14,
+          "dates": 15,
           "blockSessions": 20,
           "status": "insufficient-dates"
         },
@@ -550,16 +550,16 @@
           {
             "low": 0.4,
             "high": 0.5,
-            "count": 114,
-            "predicted": 0.49722174715066675,
-            "observed": 0.631578947368421
+            "count": 117,
+            "predicted": 0.49722729882496886,
+            "observed": 0.6410256410256411
           },
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 12,
-            "predicted": 0.5021997868514231,
-            "observed": 0.6666666666666666
+            "count": 18,
+            "predicted": 0.5019048697426851,
+            "observed": 0.5555555555555556
           }
         ],
         "forecastMin": 0.49247681553983974,
@@ -569,13 +569,13 @@
       {
         "id": "boosted",
         "name": "Boosted challenger",
-        "brier": 0.2512514024684897,
-        "logLoss": 0.6956500531121493,
+        "brier": 0.25117280647388085,
+        "logLoss": 0.6954928545663092,
         "improvement": {
-          "mean": 0.0014552822703665128,
+          "mean": 0.0014314107818742471,
           "low": null,
           "high": null,
-          "dates": 14,
+          "dates": 15,
           "blockSessions": 20,
           "status": "insufficient-dates"
         },
@@ -583,9 +583,9 @@
           {
             "low": 0.4,
             "high": 0.5,
-            "count": 126,
-            "predicted": 0.49600407573122635,
-            "observed": 0.6349206349206349
+            "count": 135,
+            "predicted": 0.4959782777591653,
+            "observed": 0.6296296296296297
           }
         ],
         "forecastMin": 0.49394984828793836,
@@ -597,38 +597,38 @@
       {
         "id": "ewma",
         "name": "EWMA baseline",
-        "qlike": 0.49494545891454456
+        "qlike": 0.4796038564119185
       },
       {
         "id": "har",
         "name": "Daily-variance HAR-style model",
-        "qlike": 0.5389321791129692,
+        "qlike": 0.5190484769517083,
         "improvement": {
-          "mean": -0.04398672019842471,
+          "mean": -0.03944462053978984,
           "low": null,
           "high": null,
-          "dates": 14,
+          "dates": 15,
           "blockSessions": 20,
           "status": "insufficient-dates"
         }
       }
     ],
     "rankIC": {
-      "mean": -0.2869047619047619,
+      "mean": -0.22666666666666666,
       "low": null,
       "high": null,
-      "dates": 14,
+      "dates": 15,
       "blockSessions": 20,
       "status": "insufficient-dates"
     },
-    "intervalCoverage80": 0.865079365079365,
+    "intervalCoverage80": 0.874074074074074,
     "annual": [
       {
         "year": 2026,
-        "dates": 14,
-        "brierBaseline": 0.25270668473885627,
-        "brierLogistic": 0.25025833089546995,
-        "meanExcess": 0.007349734763480994
+        "dates": 15,
+        "brierBaseline": 0.2526042172557551,
+        "brierLogistic": 0.25034066518565856,
+        "meanExcess": 0.006746119840831267
       }
     ],
     "daily": [
@@ -757,6 +757,15 @@
         "raw_logistic": -0.019743470807669947,
         "logistic": 0.010175171226852615,
         "boosted": 0.003202576767779988
+      },
+      {
+        "date": "2026-11-23",
+        "coin_flip": 0.0011696724923393404,
+        "base_rate": 0.0,
+        "momentum": -6.618228590895805e-05,
+        "raw_logistic": 0.016788684540476165,
+        "logistic": -0.0003236727559596068,
+        "boosted": 0.0010972099429825287
       }
     ],
     "inferenceNote": "Paired date-level moving-block bootstrap; descriptive intervals, not selection-adjusted proof or promotion permission."
@@ -941,7 +950,7 @@
       "publishedAt": "2026-11-24T05:22:27.844256+00:00",
       "snapshotId": "2026-11-23-research-2.0.0",
       "path": "records/forecasts/2026-11-23.json",
-      "resolved": false
+      "resolved": true
     },
     {
       "sessionDate": "2026-11-24",
