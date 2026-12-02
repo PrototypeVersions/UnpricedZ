@@ -5,18 +5,18 @@
     "name": "UNPRICED Risk Lab",
     "repo": "PrototypeVersions/UnpricedZ",
     "experiment": "risk-1.0.0",
-    "codeCommit": "c13dbf4c639173b8aaf8eb8257c279fcee0236cd"
+    "codeCommit": "e57dec2b7982afd684dc611e8f8cc140784da44a"
   },
-  "forecastId": "unpricedz/2026-11-30/risk-v1-variance-5s-open-close",
-  "decisionSession": "2026-11-30",
-  "informationCutoff": "2026-11-30T21:00:00+00:00",
-  "issuedAt": "2026-12-01T10:03:07.397651+00:00",
+  "forecastId": "unpricedz/2026-12-02/risk-v1-variance-5s-open-close",
+  "decisionSession": "2026-12-02",
+  "informationCutoff": "2026-12-02T21:00:00+00:00",
+  "issuedAt": "2026-12-02T22:46:35.109698+00:00",
   "entry": {
-    "session": "2026-12-01",
+    "session": "2026-12-03",
     "price": "open"
   },
   "exit": {
-    "session": "2026-12-07",
+    "session": "2026-12-09",
     "price": "close"
   },
   "task": {
@@ -47,15 +47,15 @@
     {
       "id": "har_daily",
       "role": "baseline",
-      "artifactSha256": "7ec13b0d57a892e60a122b13cc8505ce30e4287a50c4929deece6b3b8d1bb3b1",
-      "trainedThrough": "2026-11-03",
+      "artifactSha256": "e8d2e601bc5caf88eaaca4d891689dcc657109c39b176d6cdd830a6666371465",
+      "trainedThrough": "2026-12-02",
       "specificationSha256": "3e3cd3ae6f0ccdecfa7c6212a6b4980905e2b51f77d25ceb01ebd77837c3d504"
     },
     {
       "id": "garch11",
       "role": "baseline",
-      "artifactSha256": "7ec13b0d57a892e60a122b13cc8505ce30e4287a50c4929deece6b3b8d1bb3b1",
-      "trainedThrough": "2026-11-03",
+      "artifactSha256": "e8d2e601bc5caf88eaaca4d891689dcc657109c39b176d6cdd830a6666371465",
+      "trainedThrough": "2026-12-02",
       "specificationSha256": "3e3cd3ae6f0ccdecfa7c6212a6b4980905e2b51f77d25ceb01ebd77837c3d504"
     }
   ],
@@ -74,50 +74,50 @@
     ],
     "values": {
       "ewma": [
-        0.00027475688660246334,
-        0.00021715502702482635,
-        0.00025063368510401,
-        0.00015586126476504908,
-        0.0002599122975957888,
-        0.001006886317507065,
-        0.00013060777257801107,
-        7.17652729043793e-05,
-        0.00017607856583902012,
-        0.0002976728120560214
+        0.00024618525190530434,
+        0.00019324971552009168,
+        0.0002339527989468675,
+        0.00014021772460219892,
+        0.0002481955388017813,
+        0.0009182270589200958,
+        0.0001266891614780394,
+        7.693680752341047e-05,
+        0.0001810263350242786,
+        0.00026923879087488765
       ],
       "har_daily": [
-        0.00023853232125377636,
-        0.00019319269746538744,
-        0.00026871820301435775,
-        0.00012242774499921324,
-        0.00021976808980106604,
-        0.0009492787329991593,
-        0.00013013554580040157,
-        8.697901222427978e-05,
-        0.00017471274399904905,
-        0.0003031096324507199
+        0.0002242745626877396,
+        0.00020226201135292469,
+        0.0002808449807943444,
+        0.000123418537154821,
+        0.00025191359689726993,
+        0.0008712653205215218,
+        0.0001312704784547603,
+        8.11572529434469e-05,
+        0.00018200890723407405,
+        0.00031529127555759783
       ],
       "garch11": [
-        0.00026854915093155017,
-        0.0002141257304386602,
-        0.00023951401579484105,
-        0.00013142183168608486,
-        0.00022698501317543486,
-        0.0009628149246103827,
-        0.00011944754666300689,
-        9.692689312978238e-05,
-        0.00015588640017336677,
-        0.00029809809039020113
+        0.0002168346382850658,
+        0.00017089752039979854,
+        0.00022372754600674265,
+        0.00010852377570617245,
+        0.0002135119374138258,
+        0.000858086950514185,
+        0.0001163262335023384,
+        9.88508078674261e-05,
+        0.00016464275318438246,
+        0.00026492746372175005
       ]
     }
   },
   "abstained": [],
   "modelAbstentions": [],
   "provenance": {
-    "snapshotPath": "risk_records/risk-1.0.0/forecasts/2026-11-30.json",
-    "snapshotSha256": "68e50ffd1c2128ff9509f2a4b26deaed8cb78c41ae0a25ba7681c1baeb7cb044",
+    "snapshotPath": "risk_records/risk-1.0.0/forecasts/2026-12-02.json",
+    "snapshotSha256": "21a00da3cd6c4d9f5d8a4810c8d71b078a50ca2f14c11be32b6ca351bb05a489",
     "inputFingerprint": {
-      "prices": "931634d26b5a7149f261cb97ca0b061c0d707aa44d97c2364d26c05353b96edb",
+      "prices": "f99f524b32bd15c15df17d7e0342e2b114fc5a6e1cea8661ece37775ab23dbe4",
       "algorithm": "81814c6d500f450d7bdb70247ceccc57b3b31cc5dfbb6c9071cb024e161dda94"
     }
   },
@@ -128,8 +128,8 @@
     "The five-observation holding window has four NYSE session-index intervals under this contract.",
     "Issue time is when the lab froze the forecast. Hub independently determines whether receipt was timely."
   ],
-  "entryOpen": "2026-12-01T14:30:00+00:00",
-  "exitClose": "2026-12-07T21:00:00+00:00",
+  "entryOpen": "2026-12-03T14:30:00+00:00",
+  "exitClose": "2026-12-09T21:00:00+00:00",
   "holdingWindowObservations": 5,
   "contractRevision": "5bdee50d25f57dac6b85630523f9cdfeb0a5352d"
 }
