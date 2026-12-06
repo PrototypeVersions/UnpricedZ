@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_pages_deployment_retries_transient_artifact_lookup_failure():
+def test_pages_deployment_retries_one_transient_failure():
     workflow = (ROOT / ".github" / "workflows" / "site.yml").read_text()
 
     assert "id: deploy\n        continue-on-error: true" in workflow

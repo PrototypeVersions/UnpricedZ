@@ -1,11 +1,11 @@
 {
   "status": "healthy",
   "mode": "daily",
-  "attemptedAt": "2026-11-28T04:59:11.687223+00:00",
+  "attemptedAt": "2026-12-05T04:45:04.271261+00:00",
   "experiment": "research-2.0.0",
-  "latestSession": "2026-11-27",
-  "liveForecastDates": 18,
-  "completedAt": "2026-11-28T04:59:15.879974+00:00",
-  "lastSuccessfulAt": "2026-11-28T04:59:15.879981+00:00",
+  "latestSession": "2026-12-04",
+  "liveForecastDates": 21,
+  "completedAt": "2026-12-05T04:45:10.518404+00:00",
+  "lastSuccessfulAt": "2026-12-05T04:45:10.518411+00:00",
   "error": null
 }

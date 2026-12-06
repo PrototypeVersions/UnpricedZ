@@ -83,3 +83,8 @@ Subsequent corrections and tested specifications must be appended here.
 - Six site publications between November 24 and November 27 built and uploaded their complete artifacts, then failed because `deploy-pages` could not yet find the just-uploaded, run-specific artifact. Later publications succeeded without content changes.
 - Preserve the run-specific artifact name and add one delayed deployment retry after that exact transient lookup failure. The public-byte verification still runs against whichever deployment succeeds, and a failed retry still fails the job.
 - This changes publication reliability only. It does not change research code, specifications, models, targets, schedules, forecasts, resolutions, exports, portfolio rules or registered results.
+
+## 2026-12-06 — Broaden the documented Pages retry condition
+
+- A December 5 publication found its run-specific artifact and created the Pages deployment, but the deployment itself then failed on its first status check. The existing one-retry proposal already handles this failure because it retries after any failed first deployment attempt; its step names and regression test now describe that actual scope instead of only the earlier artifact-visibility symptom.
+- The second attempt remains fatal if it fails, and the public-byte verifier still runs after the successful attempt. This changes no research code, specification, model, target, schedule, forecast, resolution, export, portfolio rule or registered result.
