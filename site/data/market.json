@@ -1,72 +1,68 @@
 {
-  "asOf": "2026-12-04",
-  "breadth": 0.7777777777777778,
+  "asOf": "2026-12-07",
+  "breadth": 0.6666666666666666,
   "breadthCoverage": 9,
   "breadthDenominator": 9,
-  "spy20d": -0.006712118567743897,
-  "annualizedVol": 0.2777807902963422,
-  "crossSectionalDispersion": 0.011636352769411745,
+  "spy20d": -0.019244058537106867,
+  "annualizedVol": 0.2794048112512625,
+  "crossSectionalDispersion": 0.011726363006668386,
   "sectors": [
     {
       "ticker": "XLB",
       "name": "Materials",
-      "return20d": 0.004968437080751453,
-      "relative20d": 0.01168055564849535
+      "return20d": -0.004427325098335877,
+      "relative20d": 0.01481673343877099
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "return20d": 0.020769085787978314,
-      "relative20d": 0.02748120435572221
+      "return20d": 0.014118837417438801,
+      "relative20d": 0.03336289595454567
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "return20d": -0.018260856296705152,
-      "relative20d": -0.011548737728961256
+      "return20d": -0.015920221305831705,
+      "relative20d": 0.003323837231275162
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "return20d": 0.050347711050173105,
-      "relative20d": 0.057059829617917
+      "return20d": 0.026065073712981057,
+      "relative20d": 0.045309132250087925
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "return20d": -0.00966872322335377,
-      "relative20d": -0.0029566046556098735
+      "return20d": -0.045587043311933306,
+      "relative20d": -0.02634298477482644
     },
     {
       "ticker": "XLP",
       "name": "Consumer staples",
-      "return20d": 0.01501372872966611,
-      "relative20d": 0.021725847297410006
+      "return20d": 0.026309891973941513,
+      "relative20d": 0.04555395051104838
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "return20d": 0.025635118473662954,
-      "relative20d": 0.03234723704140685
+      "return20d": 0.023881260231600754,
+      "relative20d": 0.04312531876870762
     },
     {
       "ticker": "XLV",
       "name": "Health care",
-      "return20d": 0.002541783632009187,
-      "relative20d": 0.009253902199753083
+      "return20d": 0.0029220415433737212,
+      "relative20d": 0.02216610008048059
     },
     {
       "ticker": "XLY",
       "name": "Consumer discretionary",
-      "return20d": 0.0196361575193702,
-      "relative20d": 0.026348276087114098
+      "return20d": -0.0021262119076951302,
+      "relative20d": 0.017117846629411737
     }
   ],
   "history": [
-    {
-      "date": "2025-12-04",
-      "spy": 677.0851440429688
-    },
     {
       "date": "2025-12-05",
       "spy": 678.3712768554688
@@ -93,7 +89,7 @@
     },
     {
       "date": "2025-12-15",
-      "spy": 673.4641723632812
+      "spy": 673.4642333984375
     },
     {
       "date": "2025-12-16",
@@ -1070,6 +1066,10 @@
     {
       "date": "2026-12-04",
       "spy": 728.0800170898438
+    },
+    {
+      "date": "2026-12-07",
+      "spy": 721.1400146484375
     }
   ]
 }
