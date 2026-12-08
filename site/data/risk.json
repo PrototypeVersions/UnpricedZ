@@ -1,7 +1,7 @@
 {
   "experiment": "risk-1.0.0",
   "status": "live-shadow",
-  "updatedAt": "2026-12-08T10:00:37.574463+00:00",
+  "updatedAt": "2026-12-08T11:53:28.972685+00:00",
   "forecastDates": 23,
   "resolvedDates": 19,
   "latest": {
@@ -782,7 +782,7 @@
               {
                 "low": 0.0,
                 "rows": 19,
-                "predicted": 0.014428246172605685,
+                "predicted": 0.014428246172605682,
                 "observed": 0.5263157894736842
               }
             ]
@@ -972,13 +972,13 @@
               {
                 "low": 0.0,
                 "rows": 57,
-                "predicted": 0.05205966684482806,
+                "predicted": 0.05205966684482807,
                 "observed": 0.2807017543859649
               },
               {
                 "low": 0.1,
                 "rows": 57,
-                "predicted": 0.15743893438117093,
+                "predicted": 0.15743893438117096,
                 "observed": 0.5263157894736842
               },
               {
