@@ -2,9 +2,9 @@
   "experiment": "risk-1.0.0",
   "mode": "daily",
   "status": "healthy",
-  "attemptedAt": "2026-12-09T09:57:51.115351+00:00",
+  "attemptedAt": "2026-12-09T12:49:55.539828+00:00",
   "forecastDates": 24,
-  "completedAt": "2026-12-09T09:57:55.821298+00:00",
-  "lastSuccessfulAt": "2026-12-09T09:57:55.821307+00:00",
+  "completedAt": "2026-12-09T12:50:00.795954+00:00",
+  "lastSuccessfulAt": "2026-12-09T12:50:00.795962+00:00",
   "error": null
 }
