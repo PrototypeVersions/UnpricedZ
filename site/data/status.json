@@ -1,7 +1,7 @@
 {
   "status": "error",
   "mode": "daily",
-  "attemptedAt": "2026-12-16T10:18:58.676656+00:00",
+  "attemptedAt": "2026-12-17T01:49:13.136255+00:00",
   "experiment": "research-2.0.0",
   "error": "ValueError: Invalid OHLC values: EEM",
   "lastSuccessfulAt": "2026-12-15T17:04:05.971514+00:00"
