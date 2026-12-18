@@ -1,7 +1,7 @@
 {
   "experiment": "risk-1.0.0",
   "status": "live-shadow",
-  "updatedAt": "2026-12-18T00:51:59.375418+00:00",
+  "updatedAt": "2026-12-18T04:10:15.326477+00:00",
   "forecastDates": 29,
   "resolvedDates": 26,
   "latest": {
@@ -978,7 +978,7 @@
               {
                 "low": 0.0,
                 "rows": 64,
-                "predicted": 0.053469278708928134,
+                "predicted": 0.05346927870892813,
                 "observed": 0.3125
               },
               {
@@ -1002,7 +1002,7 @@
               {
                 "low": 0.5,
                 "rows": 7,
-                "predicted": 0.5568814905987723,
+                "predicted": 0.5568814905987722,
                 "observed": 0.8571428571428571
               }
             ]
