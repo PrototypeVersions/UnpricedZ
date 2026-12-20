@@ -100,7 +100,7 @@ themselves establish smearing bias.
 ## Workflows and public site
 
 Actual Actions show several December 15–17 research attempts failing closed on
-invalid provider OHLC; later retries succeeded. Two Pages runs failed after
+invalid provider OHLC; later retries succeeded. Four Pages runs failed after
 upload because the deployment step could not find the just-created artifact,
 and later publications succeeded. The existing draft PR 7 remains relevant for
 one delayed Pages retry and the current Hub receipt shape.
