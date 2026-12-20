@@ -1,0 +1,660 @@
+{
+  "schemaVersion": 1,
+  "experiment": "risk-1.0.0",
+  "forecastId": "risk-1.0.0:2026-12-18",
+  "sessionDate": "2026-12-18",
+  "issuedAt": "2026-12-19T00:45:48.817789+00:00",
+  "informationCutoff": "2026-12-18T21:00:00+00:00",
+  "entryDate": "2026-12-21",
+  "exitDate": "2026-12-28",
+  "entryOpen": "2026-12-21T14:30:00+00:00",
+  "exitClose": "2026-12-28T21:00:00+00:00",
+  "horizonSessions": 5,
+  "targets": {
+    "variance": "mean of squared log first open-to-close leg and four subsequent close-to-close legs",
+    "drawdown": "maximum peak-to-trough decline along entry price and five subsequent daily closes",
+    "drawdownThreshold": 0.03,
+    "varianceUnits": "squared fractional log return per session"
+  },
+  "inputVintage": {
+    "path": "risk_archive/inputs/daily-1bd870721832de59.csv.gz",
+    "csvSha256": "1bd870721832de5945a9731fec3e661b113ac2427507aa9d7627c1e015d575e6",
+    "retrievedAt": "2026-12-19T00:45:45.020013+00:00",
+    "start": "2025-09-24",
+    "end": "2026-12-18",
+    "rows": 3120,
+    "adjustment": "Provider-adjusted OHLC; outcomes use a single vintage"
+  },
+  "models": {
+    "experiment": "risk-1.0.0",
+    "fitAsOf": "2026-12-02",
+    "path": "risk_archive/risk-1.0.0/models/2026-12.joblib",
+    "modelSha256": "e8d2e601bc5caf88eaaca4d891689dcc657109c39b176d6cdd830a6666371465",
+    "provenance": {
+      "codeCommit": "e57dec2b7982afd684dc611e8f8cc140784da44a",
+      "algorithmSha256": "81814c6d500f450d7bdb70247ceccc57b3b31cc5dfbb6c9071cb024e161dda94",
+      "registrySha256": "3e3cd3ae6f0ccdecfa7c6212a6b4980905e2b51f77d25ceb01ebd77837c3d504",
+      "python": "3.11.18",
+      "packages": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.6.1",
+        "arch": "8.0.0",
+        "statsmodels": "0.14.5",
+        "joblib": "1.5.2",
+        "yfinance": "0.2.66",
+        "pandas-market-calendars": "5.1.1"
+      }
+    },
+    "inputVintage": {
+      "path": "risk_archive/inputs/training-f00ae57f69a52098.csv.gz",
+      "csvSha256": "f00ae57f69a52098a11d0277d9d6032707bf8ff0ec54abe3550f45682d8bc513",
+      "retrievedAt": "2026-12-02T22:46:31.813429+00:00",
+      "start": "2021-10-25",
+      "end": "2026-12-02",
+      "rows": 12820,
+      "adjustment": "Provider-adjusted OHLC; outcomes use a single vintage"
+    },
+    "assets": {
+      "SPY": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.04864046628176895,
+            "alpha": 0.15343104039295485,
+            "beta": 0.7873533679569137,
+            "variance": 1.3501680514862395,
+            "lastReturn": 0.12323498096562363,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.037293382178073604,
+            "alpha": 0.10988997212252631,
+            "beta": 0.8596541668289802,
+            "variance": 2.897497455434688,
+            "lastReturn": -0.025712316163446134,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      },
+      "XLB": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.05556821476352955,
+            "alpha": 0.10979197540238977,
+            "beta": 0.8352353419733318,
+            "variance": 1.5988843519242257,
+            "lastReturn": -0.695783242318668,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.08145662415530781,
+            "alpha": 0.10788032485728974,
+            "beta": 0.8364505206539445,
+            "variance": 2.07194431732957,
+            "lastReturn": -0.2711591565632324,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      },
+      "XLE": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.15906526801692472,
+            "alpha": 0.11086547856379975,
+            "beta": 0.7954622653974084,
+            "variance": 1.2995795542806636,
+            "lastReturn": -0.015715509748005566,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.03677102830780388,
+            "alpha": 0.04879134630862225,
+            "beta": 0.9369393436534106,
+            "variance": 2.584997108318966,
+            "lastReturn": 0.8679913077602365,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      },
+      "XLF": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.06652371702596528,
+            "alpha": 0.1272118702554954,
+            "beta": 0.7992454461820454,
+            "variance": 1.0103814840794456,
+            "lastReturn": 0.42038573580865884,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.1031643420578226,
+            "alpha": 0.13505977534921113,
+            "beta": 0.7874928095094103,
+            "variance": 1.1794403798627797,
+            "lastReturn": 0.6488386364096319,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      },
+      "XLI": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.07660344550091693,
+            "alpha": 0.1294631608985032,
+            "beta": 0.7832460334869181,
+            "variance": 1.5909611515759303,
+            "lastReturn": 0.5398429597099683,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.047818785937111266,
+            "alpha": 0.08920200507143622,
+            "beta": 0.874364523264821,
+            "variance": 2.694654503540679,
+            "lastReturn": 0.5045482027961615,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      },
+      "XLK": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.09567543225980538,
+            "alpha": 0.13789117802815756,
+            "beta": 0.8157677815335188,
+            "variance": 4.344369876441566,
+            "lastReturn": 0.14638946588813775,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.05932938317358999,
+            "alpha": 0.08778245356303822,
+            "beta": 0.8952284458972332,
+            "variance": 11.127671853104909,
+            "lastReturn": -0.8919606232271517,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      },
+      "XLP": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.016260650821725977,
+            "alpha": 0.05993429194685926,
+            "beta": 0.913677481198819,
+            "variance": 0.7510189131308816,
+            "lastReturn": 0.7995176756063127,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.010265702828299764,
+            "alpha": 0.04779285429049213,
+            "beta": 0.9404017861825082,
+            "variance": 1.270147180360647,
+            "lastReturn": 1.2624368318925647,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      },
+      "XLU": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.17448377242283278,
+            "alpha": 0.07069684526194231,
+            "beta": 0.7512747607199597,
+            "variance": 0.8331723664533401,
+            "lastReturn": 1.10723464875,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.03357315715115771,
+            "alpha": 0.02861373965407982,
+            "beta": 0.9433704099293974,
+            "variance": 0.9670544160512989,
+            "lastReturn": 1.380269937844444,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      },
+      "XLV": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.025508262182827365,
+            "alpha": 0.07294922403061113,
+            "beta": 0.8919928465928536,
+            "variance": 1.3599135015102324,
+            "lastReturn": 1.0004193738601348,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.011019447826103793,
+            "alpha": 0.04796477961600996,
+            "beta": 0.9419976191703725,
+            "variance": 1.6995704558004756,
+            "lastReturn": 1.672969462270791,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      },
+      "XLY": {
+        "fitAsOf": "2026-12-02",
+        "fitStart": "2021-12-02",
+        "fitLastOutcome": "2026-05-27",
+        "calibrationStart": "2026-05-28",
+        "calibrationLastOutcome": "2026-12-02",
+        "fittingDates": 1119,
+        "calibrationDates": 126,
+        "errors": {},
+        "garch": {
+          "intradayReturn": {
+            "omega": 0.03964623480262728,
+            "alpha": 0.10044510705290186,
+            "beta": 0.873966422037696,
+            "variance": 1.9931886103525231,
+            "lastReturn": -0.08236428622017279,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          },
+          "closeReturn": {
+            "omega": 0.043911296147469754,
+            "alpha": 0.07095721348673897,
+            "beta": 0.9104144826475481,
+            "variance": 3.126439461970229,
+            "lastReturn": -0.04119376495029619,
+            "asof": "2026-12-02T00:00:00",
+            "scale": 100,
+            "returnDates": 1255,
+            "firstReturnDate": "2021-12-02",
+            "convergenceFlag": 0
+          }
+        }
+      }
+    }
+  },
+  "provenance": {
+    "codeCommit": "c6a4723d95125ee0c472a145340324673159d8dd",
+    "algorithmSha256": "81814c6d500f450d7bdb70247ceccc57b3b31cc5dfbb6c9071cb024e161dda94",
+    "registrySha256": "3e3cd3ae6f0ccdecfa7c6212a6b4980905e2b51f77d25ceb01ebd77837c3d504",
+    "python": "3.11.18",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "arch": "8.0.0",
+      "statsmodels": "0.14.5",
+      "joblib": "1.5.2",
+      "yfinance": "0.2.66",
+      "pandas-market-calendars": "5.1.1"
+    }
+  },
+  "macroContext": {
+    "status": "available",
+    "inputVintage": {
+      "path": "risk_archive/inputs/macro-790bd4991a4ebb7f.json.gz",
+      "jsonSha256": "790bd4991a4ebb7fbaf1ce098f7422b438f70f2597047d057230bb8aa814afb5",
+      "retrievedAt": "2026-12-19T00:45:45.153722+00:00"
+    },
+    "features": {
+      "rate10": 4.9,
+      "slope": 0.18,
+      "credit": 1.65,
+      "inflation12": 3.7325072370586687,
+      "unemployment": 4.0,
+      "unemployment3": -0.09999999999999964
+    },
+    "use": "Dated context only; not a model input in risk-1.0.0",
+    "availabilityRule": "Use from the close of the first NYSE session strictly after the vintage date; date-only vintages are not exact release timestamps."
+  },
+  "forecasts": [
+    {
+      "ticker": "SPY",
+      "name": "S&P 500",
+      "variance": {
+        "ewma": 0.0002432497448013949,
+        "har_daily": 0.0003154806986728926,
+        "garch11": 0.00022918150046055084
+      },
+      "drawdown": {
+        "base_rate": 0.14325842696629212,
+        "volatility_only": 0.23182926217757274
+      },
+      "features": {
+        "logVar1": -8.947103321108004,
+        "logVar5": -8.050514757395613,
+        "logVar22": -8.035625868383818,
+        "logEwmaVariance": -8.321421886019388
+      },
+      "abstentions": {}
+    },
+    {
+      "ticker": "XLB",
+      "name": "Materials",
+      "variance": {
+        "ewma": 0.0002281528884893213,
+        "har_daily": 0.0002173502860961107,
+        "garch11": 0.0001930811868471577
+      },
+      "drawdown": {
+        "base_rate": 0.1978330658105939,
+        "volatility_only": 0.23100946651916304
+      },
+      "features": {
+        "logVar1": -9.198665620814493,
+        "logVar5": -8.544622959096994,
+        "logVar22": -8.178684396966883,
+        "logEwmaVariance": -8.38549459018746
+      },
+      "abstentions": {}
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy",
+      "variance": {
+        "ewma": 0.0003035395287432554,
+        "har_daily": 0.0002838187103270402,
+        "garch11": 0.0002892483497091357
+      },
+      "drawdown": {
+        "base_rate": 0.286115569823435,
+        "volatility_only": 0.2329907874878299
+      },
+      "features": {
+        "logVar1": -7.552520301882668,
+        "logVar5": -7.917669895734304,
+        "logVar22": -8.097172872702208,
+        "logEwmaVariance": -8.099998712969471
+      },
+      "abstentions": {}
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "variance": {
+        "ewma": 0.00015513661339629827,
+        "har_daily": 0.00014760522828214517,
+        "garch11": 0.0001572429459870672
+      },
+      "drawdown": {
+        "base_rate": 0.16573033707865167,
+        "volatility_only": 0.12461367681593914
+      },
+      "features": {
+        "logVar1": -8.830342006913567,
+        "logVar5": -8.520528349862943,
+        "logVar22": -8.791545354944477,
+        "logEwmaVariance": -8.771204452479129
+      },
+      "abstentions": {}
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "variance": {
+        "ewma": 0.00025358874075410927,
+        "har_daily": 0.00025697906717986807,
+        "garch11": 0.0002114045035781019
+      },
+      "drawdown": {
+        "base_rate": 0.15850722311396467,
+        "volatility_only": 0.23911233640986784
+      },
+      "features": {
+        "logVar1": -8.509254233513092,
+        "logVar5": -8.40419892069438,
+        "logVar22": -8.061907662141987,
+        "logEwmaVariance": -8.279796734044107
+      },
+      "abstentions": {}
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology",
+      "variance": {
+        "ewma": 0.0008093988576198423,
+        "har_daily": 0.0009851645482904714,
+        "garch11": 0.0007136356231621238
+      },
+      "drawdown": {
+        "base_rate": 0.32142857142857145,
+        "volatility_only": 0.5538355916580945
+      },
+      "features": {
+        "logVar1": -8.182354151506527,
+        "logVar5": -6.9829064338299025,
+        "logVar22": -6.769878839685828,
+        "logEwmaVariance": -7.119218736914854
+      },
+      "abstentions": {}
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer staples",
+      "variance": {
+        "ewma": 9.94089296343219e-05,
+        "har_daily": 9.795091250849002e-05,
+        "garch11": 9.53809665534522e-05
+      },
+      "drawdown": {
+        "base_rate": 0.06540930979133226,
+        "volatility_only": 0.06334687457977885
+      },
+      "features": {
+        "logVar1": -8.741123231530361,
+        "logVar5": -9.563195451119302,
+        "logVar22": -9.3641867814823,
+        "logEwmaVariance": -9.216268612981349
+      },
+      "abstentions": {}
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "variance": {
+        "ewma": 0.00011148465266129441,
+        "har_daily": 9.42689956278444e-05,
+        "garch11": 0.00011430400212144559
+      },
+      "drawdown": {
+        "base_rate": 0.16813804173354735,
+        "volatility_only": 0.17327676079813323
+      },
+      "features": {
+        "logVar1": -10.28776100893221,
+        "logVar5": -9.287358497781476,
+        "logVar22": -9.130735424268337,
+        "logEwmaVariance": -9.101623620831269
+      },
+      "abstentions": {}
+    },
+    {
+      "ticker": "XLV",
+      "name": "Health care",
+      "variance": {
+        "ewma": 0.00013345887982377819,
+        "har_daily": 0.0001276390120742237,
+        "garch11": 0.0001255038901592053
+      },
+      "drawdown": {
+        "base_rate": 0.10955056179775281,
+        "volatility_only": 0.11454191383474592
+      },
+      "features": {
+        "logVar1": -13.216981791446008,
+        "logVar5": -9.681296055709565,
+        "logVar22": -8.707332992702797,
+        "logEwmaVariance": -8.921717143872021
+      },
+      "abstentions": {}
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer discretionary",
+      "variance": {
+        "ewma": 0.00021955632012899922,
+        "har_daily": 0.00026212529300143745,
+        "garch11": 0.00021578239674679883
+      },
+      "drawdown": {
+        "base_rate": 0.27568218298555375,
+        "volatility_only": 0.22709936221868152
+      },
+      "features": {
+        "logVar1": -7.841481581525416,
+        "logVar5": -8.560678411528473,
+        "logVar22": -8.187331171556725,
+        "logEwmaVariance": -8.42390177462982
+      },
+      "abstentions": {}
+    }
+  ],
+  "payloadSha256": "d7a83c16af3be4032e50b7c71d92b7128a035f9d3fcd4a68f31568b6d42adf01"
+}
