@@ -43,6 +43,21 @@ def record_directory(cfg):
     return ROOT / "risk_records" / cfg["experiment"]
 
 
+def record_missed_window(cfg, context, at=None):
+    """Record a missed issue once entry has opened, without requiring price data."""
+    at = pd.Timestamp.now(tz="UTC") if at is None else pd.Timestamp(at)
+    if at.tzinfo is None:
+        raise ValueError("Missed-window timestamp must have a timezone")
+    if at < context["nextOpen"]:
+        return None
+    date = str(pd.Timestamp(context["session"]).date())
+    miss = record_directory(cfg) / "operations" / f"{date}-missed.json"
+    if not miss.exists():
+        write(miss, {"at": at.isoformat(), "sessionDate": date,
+                     "reason": "Missed pre-entry publication window; no live backfill"}, immutable=True)
+    return miss
+
+
 def resolve(frame, cfg, vintage):
     lookup = frame.set_index(["date", "ticker"])
     directory = record_directory(cfg)
@@ -149,10 +164,9 @@ def publish(data, frame, cfg, context):
     resolve(frame, cfg, vintage)
     if path.exists():
         return refresh_public(cfg)
-    if not publication_allowed(context, pd.Timestamp.now(tz="UTC")):
-        miss = directory / "operations" / f"{date}-missed.json"
-        if not miss.exists():
-            write(miss, {"at": now(), "sessionDate": date, "reason": "Missed pre-entry publication window; no live backfill"}, immutable=True)
+    publication_check = pd.Timestamp.now(tz="UTC")
+    if not publication_allowed(context, publication_check):
+        record_missed_window(cfg, context, publication_check)
         return refresh_public(cfg)
     bundles, metadata = frozen_models(frame, data, session, cfg)
     rows = []
@@ -182,6 +196,10 @@ def publish(data, frame, cfg, context):
 
 def run_daily(cfg):
     context = session_context()
+    # The exchange clock alone establishes a missed publication deadline. Record
+    # it before provider access so a bad or unavailable price response cannot
+    # leave an unexplained hole in the operational ledger.
+    record_missed_window(cfg, context)
     prices = {"benchmark": "SPY", "universe": {k:v for k,v in cfg["assets"].items() if k != "SPY"},
               "context": [], "historyStart": cfg["historyStart"]}
     data = download(prices, context["session"])
