@@ -7,6 +7,7 @@ import pytest
 
 from risk_lab.core import make_panel, strict_ewma, split_supervised, fit_asset, predict_asset, fit_garch, garch_horizons
 from risk_lab.controls import synthetic_market
+import risk_lab.live as live
 from risk_lab.live import persist_forecast, publication_allowed, verify_forecast
 from risk_lab.storage import config
 from unpriced.data import session_context
@@ -111,3 +112,23 @@ def test_risk_publication_deadline_immutability_and_hash(tmp_path):
     with pytest.raises(ValueError, match="outside"):
         persist_forecast(tmp_path / "late.json", late, context, late["issuedAt"])
     assert not (tmp_path / "late.json").exists()
+
+
+def test_missed_window_is_recorded_before_a_provider_failure(tmp_path, monkeypatch):
+    cfg = {"experiment": "risk-test", "assets": {"SPY": "Synthetic"}, "historyStart": "2020-01-01"}
+    context = session_context("2026-12-16T14:31:00Z")
+    monkeypatch.setattr(live, "record_directory", lambda _cfg: tmp_path / "risk-test")
+    monkeypatch.setattr(live, "session_context", lambda: context)
+
+    early = live.record_missed_window(cfg, context, context["close"] + pd.Timedelta(minutes=44))
+    assert early is None
+    assert not list(tmp_path.rglob("*-missed.json"))
+
+    monkeypatch.setattr(live, "download", lambda *_args, **_kwargs: (_ for _ in ()).throw(ValueError("Invalid OHLC values: SPY")))
+    with pytest.raises(ValueError, match="Invalid OHLC"):
+        live.run_daily(cfg)
+
+    operation = json.loads((tmp_path / "risk-test/operations/2026-12-15-missed.json").read_text())
+    assert operation["sessionDate"] == "2026-12-15"
+    assert pd.Timestamp(operation["at"]) >= context["nextOpen"]
+    assert operation["reason"] == "Missed pre-entry publication window; no live backfill"
