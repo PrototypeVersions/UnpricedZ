@@ -1,20 +1,20 @@
 {
   "experiment": "risk-1.0.0",
   "status": "live-shadow",
-  "updatedAt": "2026-12-19T06:16:09.998826+00:00",
-  "forecastDates": 30,
+  "updatedAt": "2026-12-22T02:47:13.988370+00:00",
+  "forecastDates": 31,
   "resolvedDates": 27,
   "latest": {
     "schemaVersion": 1,
     "experiment": "risk-1.0.0",
-    "forecastId": "risk-1.0.0:2026-12-18",
-    "sessionDate": "2026-12-18",
-    "issuedAt": "2026-12-19T00:45:48.817789+00:00",
-    "informationCutoff": "2026-12-18T21:00:00+00:00",
-    "entryDate": "2026-12-21",
-    "exitDate": "2026-12-28",
-    "entryOpen": "2026-12-21T14:30:00+00:00",
-    "exitClose": "2026-12-28T21:00:00+00:00",
+    "forecastId": "risk-1.0.0:2026-12-21",
+    "sessionDate": "2026-12-21",
+    "issuedAt": "2026-12-22T02:47:13.813560+00:00",
+    "informationCutoff": "2026-12-21T21:00:00+00:00",
+    "entryDate": "2026-12-22",
+    "exitDate": "2026-12-29",
+    "entryOpen": "2026-12-22T14:30:00+00:00",
+    "exitClose": "2026-12-29T21:00:00+00:00",
     "horizonSessions": 5,
     "targets": {
       "variance": "mean of squared log first open-to-close leg and four subsequent close-to-close legs",
@@ -23,12 +23,12 @@
       "varianceUnits": "squared fractional log return per session"
     },
     "inputVintage": {
-      "path": "risk_archive/inputs/daily-1bd870721832de59.csv.gz",
-      "csvSha256": "1bd870721832de5945a9731fec3e661b113ac2427507aa9d7627c1e015d575e6",
-      "retrievedAt": "2026-12-19T00:45:45.020013+00:00",
-      "start": "2025-09-24",
-      "end": "2026-12-18",
-      "rows": 3120,
+      "path": "risk_archive/inputs/daily-71023d01b08402f2.csv.gz",
+      "csvSha256": "71023d01b08402f2a94cc704297b0e3df15181254454f331e1e96f196ff3d725",
+      "retrievedAt": "2026-12-22T02:47:08.604609+00:00",
+      "start": "2025-09-29",
+      "end": "2026-12-21",
+      "rows": 3100,
       "adjustment": "Provider-adjusted OHLC; outcomes use a single vintage"
     },
     "models": {
@@ -426,7 +426,7 @@
       }
     },
     "provenance": {
-      "codeCommit": "c6a4723d95125ee0c472a145340324673159d8dd",
+      "codeCommit": "7f5d63176217c5cc7f17f42f6c3a91d12a133936",
       "algorithmSha256": "81814c6d500f450d7bdb70247ceccc57b3b31cc5dfbb6c9071cb024e161dda94",
       "registrySha256": "3e3cd3ae6f0ccdecfa7c6212a6b4980905e2b51f77d25ceb01ebd77837c3d504",
       "python": "3.11.18",
@@ -445,14 +445,14 @@
     "macroContext": {
       "status": "available",
       "inputVintage": {
-        "path": "risk_archive/inputs/macro-790bd4991a4ebb7f.json.gz",
-        "jsonSha256": "790bd4991a4ebb7fbaf1ce098f7422b438f70f2597047d057230bb8aa814afb5",
-        "retrievedAt": "2026-12-19T00:45:45.153722+00:00"
+        "path": "risk_archive/inputs/macro-0980b4fcb485f8aa.json.gz",
+        "jsonSha256": "0980b4fcb485f8aac07fe726cb870d7cd04169a5f947ff353cb5968e4891f8b0",
+        "retrievedAt": "2026-12-22T02:47:08.702392+00:00"
       },
       "features": {
-        "rate10": 4.9,
-        "slope": 0.18,
-        "credit": 1.65,
+        "rate10": 4.99,
+        "slope": 0.17,
+        "credit": 1.59,
         "inflation12": 3.7325072370586687,
         "unemployment": 4.0,
         "unemployment3": -0.09999999999999964
@@ -465,19 +465,19 @@
         "ticker": "SPY",
         "name": "S&P 500",
         "variance": {
-          "ewma": 0.0002432497448013949,
-          "har_daily": 0.0003154806986728926,
-          "garch11": 0.00022918150046055084
+          "ewma": 0.00023399302612206186,
+          "har_daily": 0.00031830554997983377,
+          "garch11": 0.00020785649995718876
         },
         "drawdown": {
           "base_rate": 0.14325842696629212,
-          "volatility_only": 0.23182926217757274
+          "volatility_only": 0.22771168222134214
         },
         "features": {
-          "logVar1": -8.947103321108004,
-          "logVar5": -8.050514757395613,
-          "logVar22": -8.035625868383818,
-          "logEwmaVariance": -8.321421886019388
+          "logVar1": -10.367462050966328,
+          "logVar5": -8.056363949981531,
+          "logVar22": -8.02072452536913,
+          "logEwmaVariance": -8.36021924594786
         },
         "abstentions": {}
       },
@@ -485,19 +485,19 @@
         "ticker": "XLB",
         "name": "Materials",
         "variance": {
-          "ewma": 0.0002281528884893213,
-          "har_daily": 0.0002173502860961107,
-          "garch11": 0.0001930811868471577
+          "ewma": 0.0002166635995343317,
+          "har_daily": 0.00020966320700721295,
+          "garch11": 0.0001743190308953713
         },
         "drawdown": {
           "base_rate": 0.1978330658105939,
-          "volatility_only": 0.23100946651916304
+          "volatility_only": 0.23032624301856594
         },
         "features": {
-          "logVar1": -9.198665620814493,
-          "logVar5": -8.544622959096994,
-          "logVar22": -8.178684396966883,
-          "logEwmaVariance": -8.38549459018746
+          "logVar1": -10.240424639809575,
+          "logVar5": -8.7750479555749,
+          "logVar22": -8.182025408420975,
+          "logEwmaVariance": -8.43716463983829
         },
         "abstentions": {}
       },
@@ -505,19 +505,19 @@
         "ticker": "XLE",
         "name": "Energy",
         "variance": {
-          "ewma": 0.0003035395287432554,
-          "har_daily": 0.0002838187103270402,
-          "garch11": 0.0002892483497091357
+          "ewma": 0.0002972736122121146,
+          "har_daily": 0.0002600723549204603,
+          "garch11": 0.0002839924081791486
         },
         "drawdown": {
           "base_rate": 0.286115569823435,
-          "volatility_only": 0.2329907874878299
+          "volatility_only": 0.23285083294208744
         },
         "features": {
-          "logVar1": -7.552520301882668,
-          "logVar5": -7.917669895734304,
-          "logVar22": -8.097172872702208,
-          "logEwmaVariance": -8.099998712969471
+          "logVar1": -8.407188818252,
+          "logVar5": -7.844533392542328,
+          "logVar22": -8.238062376506008,
+          "logEwmaVariance": -8.120857590015452
         },
         "abstentions": {}
       },
@@ -525,19 +525,19 @@
         "ticker": "XLF",
         "name": "Financials",
         "variance": {
-          "ewma": 0.00015513661339629827,
-          "har_daily": 0.00014760522828214517,
-          "garch11": 0.0001572429459870672
+          "ewma": 0.0001469527600635413,
+          "har_daily": 0.00013954791969720428,
+          "garch11": 0.00013839935627985259
         },
         "drawdown": {
           "base_rate": 0.16573033707865167,
-          "volatility_only": 0.12461367681593914
+          "volatility_only": 0.1222544315117327
         },
         "features": {
-          "logVar1": -8.830342006913567,
-          "logVar5": -8.520528349862943,
-          "logVar22": -8.791545354944477,
-          "logEwmaVariance": -8.771204452479129
+          "logVar1": -10.756948759267008,
+          "logVar5": -8.653024297233221,
+          "logVar22": -8.824964251059969,
+          "logEwmaVariance": -8.825399382944727
         },
         "abstentions": {}
       },
@@ -545,19 +545,19 @@
         "ticker": "XLI",
         "name": "Industrials",
         "variance": {
-          "ewma": 0.00025358874075410927,
-          "har_daily": 0.00025697906717986807,
-          "garch11": 0.0002114045035781019
+          "ewma": 0.00024175756416433417,
+          "har_daily": 0.0002552496736098652,
+          "garch11": 0.00019326867475147206
         },
         "drawdown": {
           "base_rate": 0.15850722311396467,
-          "volatility_only": 0.23911233640986784
+          "volatility_only": 0.2385931940838845
         },
         "features": {
-          "logVar1": -8.509254233513092,
-          "logVar5": -8.40419892069438,
-          "logVar22": -8.061907662141987,
-          "logEwmaVariance": -8.279796734044107
+          "logVar1": -9.677402217718017,
+          "logVar5": -8.412391379790153,
+          "logVar22": -8.052955410473649,
+          "logEwmaVariance": -8.327575134919398
         },
         "abstentions": {}
       },
@@ -565,19 +565,19 @@
         "ticker": "XLK",
         "name": "Technology",
         "variance": {
-          "ewma": 0.0008093988576198423,
-          "har_daily": 0.0009851645482904714,
-          "garch11": 0.0007136356231621238
+          "ewma": 0.0007614237045584714,
+          "har_daily": 0.0009700873073785887,
+          "garch11": 0.0006419860552964792
         },
         "drawdown": {
           "base_rate": 0.32142857142857145,
-          "volatility_only": 0.5538355916580945
+          "volatility_only": 0.5507660522094658
         },
         "features": {
-          "logVar1": -8.182354151506527,
-          "logVar5": -6.9829064338299025,
-          "logVar22": -6.769878839685828,
-          "logEwmaVariance": -7.119218736914854
+          "logVar1": -11.354852272095293,
+          "logVar5": -7.05792375078256,
+          "logVar22": -6.769862588618052,
+          "logEwmaVariance": -7.180320581641982
         },
         "abstentions": {}
       },
@@ -585,19 +585,19 @@
         "ticker": "XLP",
         "name": "Consumer staples",
         "variance": {
-          "ewma": 9.94089296343219e-05,
-          "har_daily": 9.795091250849002e-05,
-          "garch11": 9.53809665534522e-05
+          "ewma": 0.00010039700626260893,
+          "har_daily": 0.00010273825433693143,
+          "garch11": 9.610757871081181e-05
         },
         "drawdown": {
           "base_rate": 0.06540930979133226,
-          "volatility_only": 0.06334687457977885
+          "volatility_only": 0.06346205529835511
         },
         "features": {
-          "logVar1": -8.741123231530361,
-          "logVar5": -9.563195451119302,
-          "logVar22": -9.3641867814823,
-          "logEwmaVariance": -9.216268612981349
+          "logVar1": -8.971190251287844,
+          "logVar5": -9.268594410142796,
+          "logVar22": -9.303699713957517,
+          "logEwmaVariance": -9.206378169252718
         },
         "abstentions": {}
       },
@@ -605,19 +605,19 @@
         "ticker": "XLU",
         "name": "Utilities",
         "variance": {
-          "ewma": 0.00011148465266129441,
-          "har_daily": 9.42689956278444e-05,
-          "garch11": 0.00011430400212144559
+          "ewma": 0.00010641554701979418,
+          "har_daily": 9.329290047270198e-05,
+          "garch11": 0.000111063169398415
         },
         "drawdown": {
           "base_rate": 0.16813804173354735,
-          "volatility_only": 0.17327676079813323
+          "volatility_only": 0.17366736352305187
         },
         "features": {
-          "logVar1": -10.28776100893221,
-          "logVar5": -9.287358497781476,
-          "logVar22": -9.130735424268337,
-          "logEwmaVariance": -9.101623620831269
+          "logVar1": -10.538077196389128,
+          "logVar5": -9.375573077147411,
+          "logVar22": -9.123389513481442,
+          "logEwmaVariance": -9.148158873123926
         },
         "abstentions": {}
       },
@@ -625,19 +625,19 @@
         "ticker": "XLV",
         "name": "Health care",
         "variance": {
-          "ewma": 0.00013345887982377819,
-          "har_daily": 0.0001276390120742237,
-          "garch11": 0.0001255038901592053
+          "ewma": 0.00012665085547335873,
+          "har_daily": 0.00012960572647340056,
+          "garch11": 0.00011991135246351182
         },
         "drawdown": {
           "base_rate": 0.10955056179775281,
-          "volatility_only": 0.11454191383474592
+          "volatility_only": 0.11281352962435912
         },
         "features": {
-          "logVar1": -13.216981791446008,
-          "logVar5": -9.681296055709565,
-          "logVar22": -8.707332992702797,
-          "logEwmaVariance": -8.921717143872021
+          "logVar1": -10.978580315958313,
+          "logVar5": -9.740792179798174,
+          "logVar22": -8.847720222389242,
+          "logEwmaVariance": -8.974076426913593
         },
         "abstentions": {}
       },
@@ -645,24 +645,24 @@
         "ticker": "XLY",
         "name": "Consumer discretionary",
         "variance": {
-          "ewma": 0.00021955632012899922,
-          "har_daily": 0.00026212529300143745,
-          "garch11": 0.00021578239674679883
+          "ewma": 0.0002067241367676755,
+          "har_daily": 0.0002666315888074688,
+          "garch11": 0.0002006231422630791
         },
         "drawdown": {
           "base_rate": 0.27568218298555375,
-          "volatility_only": 0.22709936221868152
+          "volatility_only": 0.2253608319640987
         },
         "features": {
-          "logVar1": -7.841481581525416,
-          "logVar5": -8.560678411528473,
-          "logVar22": -8.187331171556725,
-          "logEwmaVariance": -8.42390177462982
+          "logVar1": -13.436229237681648,
+          "logVar5": -8.561163806118909,
+          "logVar22": -8.240087460633518,
+          "logEwmaVariance": -8.484125326116725
         },
         "abstentions": {}
       }
     ],
-    "payloadSha256": "d7a83c16af3be4032e50b7c71d92b7128a035f9d3fcd4a68f31568b6d42adf01"
+    "payloadSha256": "b70f0f8c122bbb117d93a9dc0c9480a3cabc7edc70e59a2c5cb1a8b5e6be0b71"
   },
   "summary": {
     "forecastDates": 27,
@@ -954,13 +954,13 @@
               {
                 "low": 0.2,
                 "rows": 54,
-                "predicted": 0.28202841685987756,
+                "predicted": 0.2820284168598776,
                 "observed": 0.5
               },
               {
                 "low": 0.30000000000000004,
                 "rows": 27,
-                "predicted": 0.31408655846858086,
+                "predicted": 0.3140865584685809,
                 "observed": 0.7407407407407407
               }
             ]
@@ -990,7 +990,7 @@
               {
                 "low": 0.2,
                 "rows": 70,
-                "predicted": 0.22987388261485917,
+                "predicted": 0.22987388261485922,
                 "observed": 0.44285714285714284
               },
               {
@@ -1331,6 +1331,15 @@
       "exitClose": "2026-12-28T21:00:00+00:00",
       "path": "risk_records/risk-1.0.0/forecasts/2026-12-18.json",
       "fileSha256": "441a0f8727328b1de03a8b075883e323579d12f6de981df2a4d79c153f40134b",
+      "resolved": false
+    },
+    {
+      "sessionDate": "2026-12-21",
+      "issuedAt": "2026-12-22T02:47:13.813560+00:00",
+      "entryOpen": "2026-12-22T14:30:00+00:00",
+      "exitClose": "2026-12-29T21:00:00+00:00",
+      "path": "risk_records/risk-1.0.0/forecasts/2026-12-21.json",
+      "fileSha256": "36f83d78128ed4921c91df60eb51804399217fecfc193aaba8e536e0190553c4",
       "resolved": false
     }
   ]
