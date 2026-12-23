@@ -1,11 +1,8 @@
 {
-  "status": "healthy",
+  "status": "error",
   "mode": "daily",
-  "attemptedAt": "2026-12-22T04:17:43.779929+00:00",
+  "attemptedAt": "2026-12-23T01:28:45.767461+00:00",
   "experiment": "research-2.0.0",
-  "latestSession": "2026-12-21",
-  "liveForecastDates": 30,
-  "completedAt": "2026-12-22T04:17:48.424263+00:00",
-  "lastSuccessfulAt": "2026-12-22T04:17:48.424270+00:00",
-  "error": null
+  "error": "ValueError: Invalid OHLC values: EEM",
+  "lastSuccessfulAt": "2026-12-22T04:17:48.424270+00:00"
 }
