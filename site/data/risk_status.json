@@ -2,7 +2,7 @@
   "experiment": "risk-1.0.0",
   "mode": "daily",
   "status": "error",
-  "attemptedAt": "2026-12-23T07:18:08.529361+00:00",
+  "attemptedAt": "2026-12-24T01:37:38.046638+00:00",
   "error": "ValueError: Invalid OHLC values: SPY",
   "lastSuccessfulAt": "2026-12-22T07:35:58.653776+00:00"
 }
