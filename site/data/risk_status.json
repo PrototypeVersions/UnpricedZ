@@ -1,10 +1,8 @@
 {
   "experiment": "risk-1.0.0",
   "mode": "daily",
-  "status": "healthy",
-  "attemptedAt": "2026-12-24T07:28:06.918958+00:00",
-  "forecastDates": 32,
-  "completedAt": "2026-12-24T07:28:11.609972+00:00",
-  "lastSuccessfulAt": "2026-12-24T07:28:11.609980+00:00",
-  "error": null
+  "status": "error",
+  "attemptedAt": "2026-12-25T01:30:22.098469+00:00",
+  "error": "ValueError: Required symbols missing: {'XLB'}",
+  "lastSuccessfulAt": "2026-12-24T07:28:11.609980+00:00"
 }
