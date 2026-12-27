@@ -14,23 +14,15 @@
 
 Subsequent corrections and tested specifications must be appended here.
 
-## 2026-12-20 — Preserve missed-window evidence through provider failures (proposed)
+## 2026-12-27 — Reconcile expired Risk Lab publication windows (proposed)
 
-- The December 15 risk decision session has neither a forecast nor an explicit
-  missed-window operation. After its entry open, several scheduled attempts
-  failed closed while validating invalid provider OHLC, so execution never
-  reached the existing missed-window writer. The following successful cycle
-  advanced to December 16. No forecast is backfilled and the historical gap is
-  retained and documented.
-- Record a missed publication deadline from the exchange clock before market
-  data download, but only after the next entry open. A provider failure can no
-  longer erase this operational fact. A run during the normal close-plus-45-
-  minute waiting period does not create a false missed event.
-- This changes operational accounting only. It does not change or refit any
-  model, forecast, target, feature, entry/exit, score, schedule, export,
-  portfolio rule, registered result, immutable snapshot or resolution. A
-  regression test reproduces a post-entry invalid-OHLC failure and checks the
-  retained operation.
+- Check for missing Risk Lab issues after daily or bootstrap attempts using the
+  NYSE calendar. Keep each existing operation and forecast. Record the current
+  observation time and the actual entry deadline for newly discovered gaps.
+- The December 15 and 22 decision dates demonstrate two failure paths: an error
+  after entry prevents the original writer from running, or the next attempt
+  moves on to a later decision session. See the dated review for the effect on
+  coverage. The check runs separately from the frozen forecast implementation.
 
 ## 2026-11-04 — Publication setup
 

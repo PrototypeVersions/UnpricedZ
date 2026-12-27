@@ -71,6 +71,9 @@ jobs:
         run: python -m hub_export
       - name: Validate frontend syntax
         run: node --check site/app.js
+      - name: Reconcile expired risk windows against the NYSE calendar
+        if: ${{ !cancelled() && (steps.operation.outputs.mode == 'daily' || steps.operation.outputs.mode == 'bootstrap') }}
+        run: python -m site_tools.record_risk_misses
       - name: Preserve risk records and attempts
         if: always()
         run: |
