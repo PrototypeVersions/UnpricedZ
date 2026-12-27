@@ -14,6 +14,16 @@
 
 Subsequent corrections and tested specifications must be appended here.
 
+## 2026-12-27 — Reconcile expired Risk Lab publication windows (proposed)
+
+- Check for missing Risk Lab issues after daily or bootstrap attempts using the
+  NYSE calendar. Keep each existing operation and forecast. Record the current
+  observation time and the actual entry deadline for newly discovered gaps.
+- The December 15 and 22 decision dates demonstrate two failure paths: an error
+  after entry prevents the original writer from running, or the next attempt
+  moves on to a later decision session. See the dated review for the effect on
+  coverage. The check runs separately from the frozen forecast implementation.
+
 ## 2026-11-04 — Publication setup
 
 - Enabled GitHub Pages with Actions after the initial calculation completed successfully but deployment lacked repository setup.
